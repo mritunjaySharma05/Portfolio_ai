@@ -2,3 +2,8 @@
 # link already shared, so they land on "/" instead of 404ing.
 /v2       /  301
 /v2.html  /  301
+
+# Cloudflare Pages strips ".html" and 308-redirects. Google Search Console
+# wants the verification file to answer 200 at its exact .html URL, so serve
+# it there as a rewrite instead of a redirect.
+/googlebdb0f5177cbb0ff3.html  /googlebdb0f5177cbb0ff3  200
